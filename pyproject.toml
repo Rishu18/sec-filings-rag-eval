@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sec-filings-rag-eval"
+version = "0.1.0"
+description = "RAG retrieval and answer evaluation on FinanceBench SEC filings"
+requires-python = ">=3.12,<3.13"
+# base: installed by plain `uv sync`
+dependencies = [
+    "pydantic==2.14.4",
+    "PyYAML==6.0.5",
+    "python-dotenv==1.2.4",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/secrag"]
+
+# Install a group with `uv sync --group <name>`, or everything with `uv sync --all-groups`.
+[dependency-groups]
+ingest = ["pypdfium2==5.16.0"]
+layout = ["docling==2.159.1"]
+retrieve = [
+    "torch==2.16.0",
+    "sentence-transformers==6.3.0",
+    "numpy==2.5.5",
+    "bm25s==0.3.17",
+    "PyStemmer==3.2.1",
+]
+eval = ["scipy==1.18.1", "scikit-learn==1.10.0"]
+dev = ["pytest==9.2.0", "ruff==0.17.8"]

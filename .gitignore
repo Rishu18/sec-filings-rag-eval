@@ -1,0 +1,13 @@
+# Data and run outputs: never committed
+/data/
+/runs/
+.env
+*.pdf
+*.jsonl
+
+# Python tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
