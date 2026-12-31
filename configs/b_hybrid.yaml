@@ -1,0 +1,5 @@
+# Dense + BM25, fused with RRF.
+name: b_hybrid
+retrieval:
+  bm25:
+    enabled: true

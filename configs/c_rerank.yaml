@@ -1,0 +1,7 @@
+# Hybrid retrieval plus cross-encoder reranker.
+name: c_rerank
+retrieval:
+  bm25:
+    enabled: true
+  reranker:
+    enabled: true
