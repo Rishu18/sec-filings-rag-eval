@@ -1,0 +1,1107 @@
+{
+  "totals": {
+    "filings": 84,
+    "failed": [],
+    "pages": 12013,
+    "empty_pages": 65,
+    "tokens": 8360399,
+    "empty_by_ink": {
+      "blank": 22,
+      "little": 6,
+      "content": 37
+    }
+  },
+  "filings": [
+    {
+      "doc_name": "3M_2018_10K",
+      "pages": 160,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 121652
+    },
+    {
+      "doc_name": "3M_2022_10K",
+      "pages": 252,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 188171
+    },
+    {
+      "doc_name": "3M_2023Q2_10Q",
+      "pages": 92,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 74151
+    },
+    {
+      "doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+      "pages": 198,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 125955
+    },
+    {
+      "doc_name": "ADOBE_2015_10K",
+      "pages": 116,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 134224
+    },
+    {
+      "doc_name": "ADOBE_2016_10K",
+      "pages": 112,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 82694
+    },
+    {
+      "doc_name": "ADOBE_2017_10K",
+      "pages": 107,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 80199
+    },
+    {
+      "doc_name": "ADOBE_2022_10K",
+      "pages": 99,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 71470
+    },
+    {
+      "doc_name": "AES_2022_10K",
+      "pages": 257,
+      "empty_pages": [
+        130,
+        187
+      ],
+      "empty_by_ink": {
+        "blank": [
+          187
+        ],
+        "little": [
+          130
+        ],
+        "content": []
+      },
+      "tokens": 192178
+    },
+    {
+      "doc_name": "AMAZON_2017_10K",
+      "pages": 85,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 60239
+    },
+    {
+      "doc_name": "AMAZON_2019_10K",
+      "pages": 83,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 57360
+    },
+    {
+      "doc_name": "AMCOR_2020_10K",
+      "pages": 195,
+      "empty_pages": [
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187
+      ],
+      "empty_by_ink": {
+        "blank": [
+          187
+        ],
+        "little": [
+          186
+        ],
+        "content": [
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185
+        ]
+      },
+      "tokens": 123588
+    },
+    {
+      "doc_name": "AMCOR_2022_8K_dated-2022-07-01",
+      "pages": 9,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 5342
+    },
+    {
+      "doc_name": "AMCOR_2023Q2_10Q",
+      "pages": 57,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 26809
+    },
+    {
+      "doc_name": "AMCOR_2023Q4_EARNINGS",
+      "pages": 14,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 9793
+    },
+    {
+      "doc_name": "AMCOR_2023_10K",
+      "pages": 156,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 98445
+    },
+    {
+      "doc_name": "AMD_2015_10K",
+      "pages": 215,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 154522
+    },
+    {
+      "doc_name": "AMD_2022_10K",
+      "pages": 121,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 83245
+    },
+    {
+      "doc_name": "AMERICANEXPRESS_2022_10K",
+      "pages": 260,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 165695
+    },
+    {
+      "doc_name": "AMERICANWATERWORKS_2020_10K",
+      "pages": 152,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 121240
+    },
+    {
+      "doc_name": "AMERICANWATERWORKS_2021_10K",
+      "pages": 181,
+      "empty_pages": [
+        150,
+        152,
+        154,
+        156
+      ],
+      "empty_by_ink": {
+        "blank": [
+          156
+        ],
+        "little": [],
+        "content": [
+          150,
+          152,
+          154
+        ]
+      },
+      "tokens": 132628
+    },
+    {
+      "doc_name": "AMERICANWATERWORKS_2022_10K",
+      "pages": 306,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 203407
+    },
+    {
+      "doc_name": "BESTBUY_2017_10K",
+      "pages": 109,
+      "empty_pages": [
+        100
+      ],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [
+          100
+        ],
+        "content": []
+      },
+      "tokens": 70225
+    },
+    {
+      "doc_name": "BESTBUY_2019_10K",
+      "pages": 107,
+      "empty_pages": [
+        20,
+        99
+      ],
+      "empty_by_ink": {
+        "blank": [
+          20
+        ],
+        "little": [
+          99
+        ],
+        "content": []
+      },
+      "tokens": 71220
+    },
+    {
+      "doc_name": "BESTBUY_2023_10K",
+      "pages": 75,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 58679
+    },
+    {
+      "doc_name": "BESTBUY_2024Q2_10Q",
+      "pages": 30,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 20788
+    },
+    {
+      "doc_name": "BLOCK_2016_10K",
+      "pages": 121,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 77687
+    },
+    {
+      "doc_name": "BLOCK_2020_10K",
+      "pages": 158,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 110416
+    },
+    {
+      "doc_name": "BOEING_2018_10K",
+      "pages": 136,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 77799
+    },
+    {
+      "doc_name": "BOEING_2022_10K",
+      "pages": 190,
+      "empty_pages": [
+        59
+      ],
+      "empty_by_ink": {
+        "blank": [
+          59
+        ],
+        "little": [],
+        "content": []
+      },
+      "tokens": 105202
+    },
+    {
+      "doc_name": "COCACOLA_2017_10K",
+      "pages": 197,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 149088
+    },
+    {
+      "doc_name": "COCACOLA_2021_10K",
+      "pages": 183,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 139665
+    },
+    {
+      "doc_name": "COCACOLA_2022_10K",
+      "pages": 183,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 134419
+    },
+    {
+      "doc_name": "CORNING_2020_10K",
+      "pages": 138,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 84262
+    },
+    {
+      "doc_name": "CORNING_2021_10K",
+      "pages": 125,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 83254
+    },
+    {
+      "doc_name": "CORNING_2022_10K",
+      "pages": 159,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 96452
+    },
+    {
+      "doc_name": "COSTCO_2021_10K",
+      "pages": 76,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 44765
+    },
+    {
+      "doc_name": "CVSHEALTH_2018_10K",
+      "pages": 392,
+      "empty_pages": [
+        73,
+        77
+      ],
+      "empty_by_ink": {
+        "blank": [
+          73,
+          77
+        ],
+        "little": [],
+        "content": []
+      },
+      "tokens": 286582
+    },
+    {
+      "doc_name": "CVSHEALTH_2022_10K",
+      "pages": 213,
+      "empty_pages": [
+        205
+      ],
+      "empty_by_ink": {
+        "blank": [
+          205
+        ],
+        "little": [],
+        "content": []
+      },
+      "tokens": 172510
+    },
+    {
+      "doc_name": "FOOTLOCKER_2022_8K_dated-2022-05-20",
+      "pages": 4,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 1634
+    },
+    {
+      "doc_name": "FOOTLOCKER_2022_8K_dated_2022-08-19",
+      "pages": 31,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 17123
+    },
+    {
+      "doc_name": "GENERALMILLS_2019_10K",
+      "pages": 140,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 92883
+    },
+    {
+      "doc_name": "GENERALMILLS_2020_10K",
+      "pages": 127,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 92525
+    },
+    {
+      "doc_name": "GENERALMILLS_2022_10K",
+      "pages": 127,
+      "empty_pages": [
+        97,
+        114,
+        116,
+        118,
+        120,
+        122,
+        124,
+        126
+      ],
+      "empty_by_ink": {
+        "blank": [
+          97,
+          114,
+          116,
+          118,
+          120,
+          122,
+          124,
+          126
+        ],
+        "little": [],
+        "content": []
+      },
+      "tokens": 86408
+    },
+    {
+      "doc_name": "JOHNSON_JOHNSON_2022Q4_EARNINGS",
+      "pages": 24,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 16479
+    },
+    {
+      "doc_name": "JOHNSON_JOHNSON_2022_10K",
+      "pages": 151,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 110760
+    },
+    {
+      "doc_name": "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+      "pages": 24,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 15756
+    },
+    {
+      "doc_name": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+      "pages": 27,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 14056
+    },
+    {
+      "doc_name": "JPMORGAN_2021Q1_10Q",
+      "pages": 179,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 135931
+    },
+    {
+      "doc_name": "JPMORGAN_2022Q2_10Q",
+      "pages": 197,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 151354
+    },
+    {
+      "doc_name": "JPMORGAN_2022_10K",
+      "pages": 382,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 327886
+    },
+    {
+      "doc_name": "JPMORGAN_2023Q2_10Q",
+      "pages": 217,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 172199
+    },
+    {
+      "doc_name": "KRAFTHEINZ_2019_10K",
+      "pages": 152,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 114632
+    },
+    {
+      "doc_name": "LOCKHEEDMARTIN_2020_10K",
+      "pages": 132,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 105150
+    },
+    {
+      "doc_name": "LOCKHEEDMARTIN_2021_10K",
+      "pages": 136,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 106700
+    },
+    {
+      "doc_name": "LOCKHEEDMARTIN_2022_10K",
+      "pages": 130,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 105492
+    },
+    {
+      "doc_name": "MGMRESORTS_2018_10K",
+      "pages": 188,
+      "empty_pages": [
+        142
+      ],
+      "empty_by_ink": {
+        "blank": [
+          142
+        ],
+        "little": [],
+        "content": []
+      },
+      "tokens": 140836
+    },
+    {
+      "doc_name": "MGMRESORTS_2020_10K",
+      "pages": 150,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 119759
+    },
+    {
+      "doc_name": "MGMRESORTS_2022Q4_EARNINGS",
+      "pages": 15,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 11046
+    },
+    {
+      "doc_name": "MGMRESORTS_2022_10K",
+      "pages": 220,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 143949
+    },
+    {
+      "doc_name": "MGMRESORTS_2023Q2_10Q",
+      "pages": 62,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 39951
+    },
+    {
+      "doc_name": "MICROSOFT_2016_10K",
+      "pages": 121,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 79718
+    },
+    {
+      "doc_name": "MICROSOFT_2023_10K",
+      "pages": 116,
+      "empty_pages": [
+        115
+      ],
+      "empty_by_ink": {
+        "blank": [
+          115
+        ],
+        "little": [],
+        "content": []
+      },
+      "tokens": 68891
+    },
+    {
+      "doc_name": "NETFLIX_2015_10K",
+      "pages": 72,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 48067
+    },
+    {
+      "doc_name": "NETFLIX_2017_10K",
+      "pages": 73,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 48739
+    },
+    {
+      "doc_name": "NIKE_2018_10K",
+      "pages": 97,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 78593
+    },
+    {
+      "doc_name": "NIKE_2019_10K",
+      "pages": 104,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 73885
+    },
+    {
+      "doc_name": "NIKE_2021_10K",
+      "pages": 109,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 79774
+    },
+    {
+      "doc_name": "NIKE_2023_10K",
+      "pages": 106,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 74131
+    },
+    {
+      "doc_name": "PAYPAL_2022_10K",
+      "pages": 134,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 96278
+    },
+    {
+      "doc_name": "PEPSICO_2021_10K",
+      "pages": 549,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 235091
+    },
+    {
+      "doc_name": "PEPSICO_2022_10K",
+      "pages": 503,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 245436
+    },
+    {
+      "doc_name": "PEPSICO_2023Q1_EARNINGS",
+      "pages": 16,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 8047
+    },
+    {
+      "doc_name": "PEPSICO_2023_8K_dated-2023-05-05",
+      "pages": 5,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 1778
+    },
+    {
+      "doc_name": "PEPSICO_2023_8K_dated-2023-05-30",
+      "pages": 172,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 111620
+    },
+    {
+      "doc_name": "PFIZER_2021_10K",
+      "pages": 143,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 146324
+    },
+    {
+      "doc_name": "Pfizer_2023Q2_10Q",
+      "pages": 72,
+      "empty_pages": [
+        1
+      ],
+      "empty_by_ink": {
+        "blank": [
+          1
+        ],
+        "little": [],
+        "content": []
+      },
+      "tokens": 60925
+    },
+    {
+      "doc_name": "ULTABEAUTY_2023Q4_EARNINGS",
+      "pages": 9,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 4898
+    },
+    {
+      "doc_name": "ULTABEAUTY_2023_10K",
+      "pages": 105,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 64430
+    },
+    {
+      "doc_name": "VERIZON_2021_10K",
+      "pages": 120,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 96616
+    },
+    {
+      "doc_name": "VERIZON_2022_10K",
+      "pages": 124,
+      "empty_pages": [],
+      "empty_by_ink": {
+        "blank": [],
+        "little": [],
+        "content": []
+      },
+      "tokens": 96970
+    },
+    {
+      "doc_name": "WALMART_2018_10K",
+      "pages": 304,
+      "empty_pages": [
+        59
+      ],
+      "empty_by_ink": {
+        "blank": [
+          59
+        ],
+        "little": [],
+        "content": []
+      },
+      "tokens": 195205
+    },
+    {
+      "doc_name": "WALMART_2019_10K",
+      "pages": 155,
+      "empty_pages": [
+        89,
+        91,
+        93,
+        95,
+        97,
+        99,
+        101,
+        103,
+        105,
+        107,
+        109,
+        111,
+        113,
+        115,
+        117,
+        119,
+        121,
+        123,
+        125,
+        127,
+        129,
+        131,
+        133,
+        135,
+        137,
+        139,
+        141,
+        143,
+        145
+      ],
+      "empty_by_ink": {
+        "blank": [
+          145
+        ],
+        "little": [
+          89,
+          93
+        ],
+        "content": [
+          91,
+          95,
+          97,
+          99,
+          101,
+          103,
+          105,
+          107,
+          109,
+          111,
+          113,
+          115,
+          117,
+          119,
+          121,
+          123,
+          125,
+          127,
+          129,
+          131,
+          133,
+          135,
+          137,
+          139,
+          141,
+          143
+        ]
+      },
+      "tokens": 99698
+    },
+    {
+      "doc_name": "WALMART_2020_10K",
+      "pages": 170,
+      "empty_pages": [
+        53
+      ],
+      "empty_by_ink": {
+        "blank": [
+          53
+        ],
+        "little": [],
+        "content": []
+      },
+      "tokens": 126756
+    }
+  ]
+}

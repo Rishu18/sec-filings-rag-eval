@@ -16,3 +16,28 @@
 - **Leak test skips without data.** A skip means the check did not run, so it gives no protection on a fresh clone or in CI.
 - **One question exceeds the query budget.** Of 150 questions, one is 173 tokens against a budget of 96 (median 32, p95 82, next longest 96). Chunk size stays at 384 and the reranker is unchanged, because a live system also receives long queries and may not be able to use a larger model. The check allows exactly one.
 - **To do in SEC-09.** Choose how to handle a long query (for example truncate the chunk or the query), count the truncated pairs (the backlog expects zero), and report that question's result. One real case is too few to judge a policy, so also test with made-up long queries.
+
+## SEC-04: pages with no extractable text (1 Jan)
+
+- Parser: pypdfium2. 84 filings, 12,013 pages, 65 pages with no text.
+- Measured ink on those 65 pages (rendered, share of dark pixels): 22 under 0.1% (blank),
+  6 between 0.1% and 2%, 37 over 2% (real content). The cut-offs are rough.
+- The 37 are image-only pages in three filings: WALMART_2019_10K (26), AMCOR_2020_10K (8),
+  AMERICANWATERWORKS_2021_10K (3).
+- Decision: no OCR for now (37 of 12,013 pages, 0.3%). Their content cannot be retrieved.
+- Revisit in SEC-05, where Docling can run OCR.
+- Not checked: whether pages that do have some text also hold text inside images.
+
+## SEC-04: page check word matching (1 Jan)
+
+- Score: share of the evidence's unique words found on the page; repeats count once.
+- Lowercased; thousands commas removed (1,577 = 1577); decimals such as 4.5 stay whole.
+- The parser report now groups pages with no text by visible ink (blank, little, content).
+
+## SEC-04: page convention result (1 Jan)
+
+- The dataset's evidence_page_num matches our zero-based page_index with no conversion.
+- Best at page n: 189 of 189 evidence items, 100% (95% Wilson CI 98.0% to 100%).
+- Median word overlap: 1.0 at page n, 0.23 at n-1, 0.32 at n+1. Smallest lead of page n
+  over its best neighbour: 0.15. Lowest score at page n: 0.58.
+- Limit: evidence items are not independent, so the interval is probably too narrow.
