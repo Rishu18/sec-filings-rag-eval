@@ -1,0 +1,126 @@
+{
+  "model_load_seconds": 4.207003917079419,
+  "failed": [],
+  "pages": [
+    {
+      "doc_name": "3M_2022_10K",
+      "page_index": 81,
+      "pdfium_seconds": 0.015445541008375585,
+      "docling_seconds": 4.512002457980998
+    },
+    {
+      "doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+      "page_index": 116,
+      "pdfium_seconds": 0.011873541050590575,
+      "docling_seconds": 1.8973889999324456
+    },
+    {
+      "doc_name": "AMAZON_2017_10K",
+      "page_index": 25,
+      "pdfium_seconds": 0.007640082971192896,
+      "docling_seconds": 0.9711430839961395
+    },
+    {
+      "doc_name": "AMAZON_2019_10K",
+      "page_index": 38,
+      "pdfium_seconds": 0.005262916907668114,
+      "docling_seconds": 1.3839031250681728
+    },
+    {
+      "doc_name": "AMD_2015_10K",
+      "page_index": 77,
+      "pdfium_seconds": 0.009099707938730717,
+      "docling_seconds": 0.7025488329818472
+    },
+    {
+      "doc_name": "AMERICANEXPRESS_2022_10K",
+      "page_index": 98,
+      "pdfium_seconds": 0.009413749910891056,
+      "docling_seconds": 3.615115249995142
+    },
+    {
+      "doc_name": "BESTBUY_2019_10K",
+      "page_index": 90,
+      "pdfium_seconds": 0.006886208080686629,
+      "docling_seconds": 0.28560866601765156
+    },
+    {
+      "doc_name": "BLOCK_2020_10K",
+      "page_index": 143,
+      "pdfium_seconds": 0.012865707976743579,
+      "docling_seconds": 3.015647375024855
+    },
+    {
+      "doc_name": "BOEING_2018_10K",
+      "page_index": 113,
+      "pdfium_seconds": 0.007773957913741469,
+      "docling_seconds": 2.3410456250421703
+    },
+    {
+      "doc_name": "BOEING_2022_10K",
+      "page_index": 88,
+      "pdfium_seconds": 0.007671999977901578,
+      "docling_seconds": 0.817700375104323
+    },
+    {
+      "doc_name": "CORNING_2020_10K",
+      "page_index": 126,
+      "pdfium_seconds": 0.008457957999780774,
+      "docling_seconds": 2.995596667053178
+    },
+    {
+      "doc_name": "CORNING_2022_10K",
+      "page_index": 80,
+      "pdfium_seconds": 0.006347332964651287,
+      "docling_seconds": 2.217006041901186
+    },
+    {
+      "doc_name": "CVSHEALTH_2018_10K",
+      "page_index": 324,
+      "pdfium_seconds": 0.013236958999186754,
+      "docling_seconds": 1.080904791946523
+    },
+    {
+      "doc_name": "LOCKHEEDMARTIN_2022_10K",
+      "page_index": 79,
+      "pdfium_seconds": 0.006662999978289008,
+      "docling_seconds": 4.323704040958546
+    },
+    {
+      "doc_name": "NIKE_2023_10K",
+      "page_index": 81,
+      "pdfium_seconds": 0.007462749956175685,
+      "docling_seconds": 3.1913897920167074
+    },
+    {
+      "doc_name": "Pfizer_2023Q2_10Q",
+      "page_index": 11,
+      "pdfium_seconds": 0.006101457984186709,
+      "docling_seconds": 3.328253375017084
+    },
+    {
+      "doc_name": "VERIZON_2021_10K",
+      "page_index": 72,
+      "pdfium_seconds": 0.015806957962922752,
+      "docling_seconds": 2.0562566668959334
+    },
+    {
+      "doc_name": "WALMART_2018_10K",
+      "page_index": 158,
+      "pdfium_seconds": 0.01526112505234778,
+      "docling_seconds": 2.3824614170007408
+    },
+    {
+      "doc_name": "WALMART_2019_10K",
+      "page_index": 86,
+      "pdfium_seconds": 0.00879441702272743,
+      "docling_seconds": 1.5994547499576584
+    },
+    {
+      "doc_name": "WALMART_2020_10K",
+      "page_index": 57,
+      "pdfium_seconds": 0.008056625025346875,
+      "docling_seconds": 0.43102270795498043
+    }
+  ]
+}
